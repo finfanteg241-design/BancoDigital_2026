@@ -59,7 +59,7 @@ BanacoDigital_2026/
 - MongoDB for VS Code
 - GitLens
 
-## 🌐 Versionamiento
+## 🌐  Versionamiento
 
 El control de versiones se realiza con Git.
 Ejemplo de flujo de trabajo:
