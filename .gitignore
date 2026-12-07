@@ -1,0 +1,11 @@
+.env
+tmp
+
+
+
+
+# No suba archivos de esta carpeta
+.venv/
+myenv/
+venv/
+.myenv/
