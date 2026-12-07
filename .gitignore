@@ -1,11 +1,14 @@
-.env
-tmp
+# Indicar a git que exluya tales tipos archivo git commit y push
 
-
-
-
-# No suba archivos de esta carpeta
-.venv/
+# Entorno Virtual
 myenv/
 venv/
-.myenv/
+.env/
+
+# Archivos Temporales
+*.pyc
+__pycache__/
+.DS_Store
+
+# Variables Entorno - Secret
+.env
